@@ -1,0 +1,46 @@
+body{
+    background-color: #022ab0;
+}
+
+div{
+    text-align: center;
+    padding-bottom: 20%;
+
+}
+
+
+button{
+    border: none;
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+p{
+    font-size: 20px;
+    font-family: "Jaro", sans-serif;
+}
+
+#btn__back{
+    font-size: 20px;
+    padding: 10px;
+    background: none;
+    color: #fff;
+    
+
+    
+}
+
+#btn__back:active{
+    color: black;
+}
+
+#proj__1{
+
+    
+}
+
+
+

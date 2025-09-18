@@ -1,0 +1,229 @@
+body{
+    background-color: #022ab0;
+    
+}
+
+.primeira{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24pt;
+    color: #ffff;
+    background-image: linear-gradient(to bottom, #002fc9 67%, #fff);
+    position: absolute;
+    padding-top: 50%;
+    padding-left: 5%;
+    padding-right: -10%;
+    padding-bottom: 40%;
+    top: -69%;
+    left: -1%;
+    z-index: 2;
+    
+
+    
+}
+
+ul{
+    font-family: Calibri;
+    font-size: 18pt;
+}
+
+li{
+    padding-top: 10px;
+    margin-left: 10%;
+}
+
+#devEnd{
+    font-family: Calibri;
+    font-size: 14.5pt;
+    color: rgba(255, 255, 255, 0.104);
+    margin: 0px;
+    margin-top: -12%;
+    margin-left: 23px;
+ 
+
+}
+
+h2{
+    font-family: "Jaro", sans-serif;
+    font-size: 44pt;
+    margin: 0px;
+    margin-top: 40%;
+    margin-left: -12%;
+    margin-right: 0%;
+    
+}
+
+img{
+    position: absolute;
+    margin: 0px;
+    padding-top: 40px;
+    border-radius:50%;
+    width: 55%;
+    height: 11.5%;
+    z-index: 1;
+    
+
+}
+
+.segunda{
+    text-align: center;
+    padding-top: 0%;
+    color: #fff;
+}
+
+h1{
+    font-size: 48pt;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 15%;
+
+
+}
+
+#cabeca{
+    font-size: 22pt;
+    font-family: Calibri;
+    padding-top: 10%;
+    padding-left: 15%;
+
+}
+
+#texto{
+    font-size: 15pt;
+    font-family: Arial;
+    padding-top: 1%;
+    padding-left: 19%;
+}
+
+button#projetos{
+    position: absolute;
+    top: 92%;
+    left: 36%;
+    padding: 35px;
+    padding-left: 90px;
+    padding-right: 90px;
+    border-radius: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28pt;
+    background-color: #6a8cfa;
+    border-color: #fff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+    
+}
+
+button#redes{
+    position: absolute;
+    top: 92%;
+    left: 70%;
+    padding: 35px;
+    padding-left: 90px;
+    padding-right: 90px;
+    border-radius: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28pt;
+    background-color: #022ab0;
+    border-color: #fff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+    
+}
+
+#projetos:active{
+    background-color: #022ab0;
+}
+
+#redes:active{
+    background-color: #6a8cfa;
+}
+
+#argo__mentos{
+    margin: 0px;
+    margin-bottom: -180%;
+    color: black;
+    padding-top: 80%;
+}
+
+
+
+h3{
+    order: 2;
+    font-size: 30pt;
+    font-family: "Jaro", sans-serif;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    top: 25%;
+    left: 37%;
+    padding-bottom: 25%;
+    padding-top: 3%;
+    padding-left: 5%;
+    padding-right: 5%;
+    border-radius: 30px;
+    
+}
+
+#link--li{
+    order: 1;
+    font-size: 20pt;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 48%;
+    left: 44%;
+    
+}
+
+#link--git{
+    order: 1;
+    font-size: 20pt;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 56%;
+    left: 44%;
+    
+    
+}
+
+#link--cell{
+    order: 1;
+    font-size: 20pt;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 64%;
+    left: 44%;
+    
+    
+}
+
+#remover{
+    
+    order: 1;
+    border: none;
+    background: none;
+    color: #fff;
+    font-size: 15pt;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 32%;
+    left: 60%;
+    
+
+}
+
+#remover:hover{
+    color: #4a4a4b;
+}
+
+#remover:active{
+    color: red;
+}
+
+#meios-de-contatos{
+    color: #fff;
+    
+
+    
+}
+
